@@ -21,6 +21,7 @@ export function Header({ dark, setDark }) {
                     <a href="#projects" className="text-sm font-medium hover:text-indigo-600 transition-colors">Projets</a>
                     <a href="#experience" className="text-sm font-medium hover:text-indigo-600 transition-colors">Expérience</a>
                     <a href="#formation" className="text-sm font-medium hover:text-indigo-600 transition-colors">Formation</a>
+                    <a href="#cv" className="text-sm font-medium hover:text-indigo-600 transition-colors">CV</a>
                     <a href="#skills" className="text-sm font-medium hover:text-indigo-600 transition-colors">Skills</a>
                     <a href="#contact" className="text-sm font-medium hover:text-indigo-600 transition-colors">Contact</a>
                 </nav>
