@@ -17,13 +17,13 @@ const certifications = [
     },
     {
         id: 2,
-        title: "Web Development Bootcamp",
+        title: "Intro to Artificial Intelligence",
         issuer: "Le Wagon",
-        date: "2024",
+        date: "Mai 2024",
         icon: Code,
         color: "from-purple-500 to-pink-500",
-        description: "Formation intensive en développement web full-stack",
-        skills: ["Ruby on Rails", "JavaScript", "React", "PostgreSQL"],
+        description: "Formation intensive en intelligence artificielle et machine learning",
+        skills: ["AI/ML", "Python", "Data Science", "Neural Networks"],
         link: "https://app.lewagon.school/certificates/8q0fo3j44h",
         verified: true
     }
