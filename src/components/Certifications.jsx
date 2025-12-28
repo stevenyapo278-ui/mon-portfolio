@@ -26,6 +26,18 @@ const certifications = [
         skills: ["AI/ML", "Python", "Data Science", "Neural Networks"],
         link: "https://app.lewagon.school/certificates/8q0fo3j44h",
         verified: true
+    },
+    {
+        id: 3,
+        title: "Intro to Docker",
+        issuer: "Le Wagon",
+        date: "Mai 2024",
+        icon: Code,
+        color: "from-blue-500 to-cyan-500",
+        description: "Formation en conteneurisation et déploiement d'applications avec Docker",
+        skills: ["Docker", "Containers", "DevOps", "CI/CD"],
+        link: "https://app.lewagon.school/certificates/xossou76nu",
+        verified: true
     }
 ]
 
@@ -42,7 +54,7 @@ export default function Certifications() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {certifications.map((cert, index) => {
                     const Icon = cert.icon
                     return (
