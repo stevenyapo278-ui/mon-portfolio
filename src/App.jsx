@@ -6,6 +6,7 @@ import Projects from './components/Projects'
 import Stats from './components/Stats'
 import Blog from './components/Blog'
 import CVViewer from './components/CVViewer'
+import Certifications from './components/Certifications'
 
 export default function ModernPortfolio() {
   const [dark, setDark] = useState(false)
@@ -23,6 +24,7 @@ export default function ModernPortfolio() {
           <Projects />
           <Experience />
           <Formation />
+          <Certifications />
           <CVViewer />
           <Blog />
           <Contact />
